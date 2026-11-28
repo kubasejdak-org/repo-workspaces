@@ -1,9 +1,6 @@
 {
   "folders": [
     {
-      "path": ".",
-    },
-    {
       "path": "/repos/binary-run-action",
     },
     {
@@ -29,6 +26,9 @@
     },
     {
       "path": "/repos/valgrind-run-action",
+    },
+    {
+      "path": ".",
     },
   ],
 }
