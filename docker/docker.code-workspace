@@ -1,9 +1,6 @@
 {
   "folders": [
     {
-      "path": ".",
-    },
-    {
       "path": "/repos/docker-cpp",
     },
     {
@@ -17,6 +14,9 @@
     },
     {
       "path": "/repos/docker-tools",
+    },
+    {
+      "path": ".",
     },
   ],
 }
